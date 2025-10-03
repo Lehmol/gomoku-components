@@ -1,16 +1,11 @@
 import { Stone } from "../Stone/Stone";
+import styles from "./Gameboard.module.css";
 
-export const GameBoard = ({
-  size,
-  cells,
-  onCellClick,
-  disabled,
-  currentPlayer,
-}) => {
+export const GameBoard = ({ size, cells, onCellClick, disabled }) => {
   return (
-    <div className="game-board">
+    <div className={styles.gameBoard}>
       <div
-        className="board-grid"
+        className={styles.boardGrid}
         style={{
           gridTemplateColumns: `repeat(${size}, 1fr)`,
           gridTemplateRows: `repeat(${size}, 1fr)`,
@@ -20,7 +15,7 @@ export const GameBoard = ({
           row.map((cell, colIndex) => (
             <div
               key={`${rowIndex}-${colIndex}`}
-              className="board-cell"
+              className={styles.boardCell}
               onClick={() => !disabled && onCellClick(colIndex, rowIndex)}
             >
               {cell && <Stone color={cell} />}

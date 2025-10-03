@@ -1,9 +1,18 @@
-export const Button = ({ children, onClick, variant, disabled }) => {
+import styles from "./Button.module.css";
+
+export const Button = ({
+  children,
+  onClick,
+  variant = "primary",
+  disabled,
+}) => {
+  const variantClass =
+    variant === "primary" ? styles.buttonPrimary : styles.buttonSeconday;
   return (
     <button
       onClick={onClick}
       disabled={disabled}
-      className={`button button-${variant}`}
+      className={`${styles.button} ${variantClass}`}
     >
       {children}
     </button>

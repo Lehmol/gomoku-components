@@ -1,0 +1,55 @@
+.players {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.playerCard {
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  min-width: 150px;
+  background-color: #f9f9f9;
+}
+
+.playerCard.active {
+  border-color: #007bff;
+  background-color: #e7f3ff;
+}
+
+.playerCard.winner {
+  border-color: #28a745;
+  background-color: #d4edda;
+}
+
+.playerInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.playerName {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.playerColor {
+  display: flex;
+  align-items: center;
+}
+
+.playerTurn {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #007bff;
+  font-weight: bold;
+}
+
+.playerWinner {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #28a745;
+  font-weight: bold;
+}

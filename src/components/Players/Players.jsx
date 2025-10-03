@@ -1,25 +1,28 @@
 import { Stone } from "../Stone/Stone";
+import styles from "./Players.module.css";
 
 export const Players = ({ players, currentPlayer, winner }) => {
   return (
-    <div className="players">
+    <div className={styles.players}>
       {players.map((player) => (
         <div
           key={player.id}
-          className={`player-card ${
-            currentPlayer === player.id ? "active" : ""
-          } ${winner === player.id ? "winner" : ""}`}
+          className={`${styles.playerCard} ${
+            currentPlayer === player.id ? styles.active : ""
+          } ${winner === player.id ? styles.winner : ""}`}
         >
-          <div className="player-info">
-            <div className="player-name">{player.name}</div>
-            <div className="player-color">
+          <div className={styles.playerInfo}>
+            <div className={styles.playerName}>{player.name}</div>
+            <div className={styles.playerColor}>
               <Stone color={player.color} />
             </div>
           </div>
           {currentPlayer === player.id && (
-            <div className="player-turn">Your turn</div>
+            <div className={styles.playerTurn}>Your turn</div>
           )}
-          {winner === player.id && <div className="player-winner">Winner!</div>}
+          {winner === player.id && (
+            <div className={styles.playerWinner}>Winner!</div>
+          )}
         </div>
       ))}
     </div>

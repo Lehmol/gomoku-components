@@ -1,0 +1,16 @@
+.stone {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #333;
+}
+
+.stoneBlack {
+  background-color: #000;
+  border-color: #333;
+}
+
+.stoneWhite {
+  background-color: #fff;
+  border-color: #ccc;
+}

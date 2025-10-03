@@ -1,0 +1,29 @@
+.gameBoard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.boardGrid {
+  display: grid;
+  gap: 0;
+  background-color: #daa520;
+  border: 2px solid #8b6914;
+  padding: 10px;
+}
+
+.boardCell {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #8b6914;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background-color: #daa520;
+}
+
+.boardCell:hover {
+  background-color: #c9941f;
+}
