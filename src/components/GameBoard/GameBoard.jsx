@@ -10,7 +10,7 @@ export const GameBoard = ({
   return (
     <div className="game-board">
       <div
-        classname="board-grid"
+        className="board-grid"
         style={{
           gridTemplateColumns: `repeat(${size}, 1fr)`,
           gridTemplateRows: `repeat(${size}, 1fr)`,
