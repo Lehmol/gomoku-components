@@ -1,3 +1,5 @@
+import { Stone } from "../Stone/Stone";
+
 export const GameBoard = ({
   size,
   cells,

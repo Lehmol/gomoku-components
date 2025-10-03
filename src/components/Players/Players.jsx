@@ -1,3 +1,5 @@
+import { Stone } from "../Stone/Stone";
+
 export const Players = ({ players, currentPlayer, winner }) => {
   return (
     <div className="players">
